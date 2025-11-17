@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELCOME TO TRASHDASH!</title>
+    <link rel="stylesheet" href="TRASHDASH.css">
+</head>
+<body> 
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay muted loop playsinline
+        class="bg-video">
+        <source src="SOUNDS/67116-521253275_small.mp4" type="video/mp4">
+    </video>
+
+    
+    <audio id="bgm" src="SOUNDS/BGM1.mp3" loop></audio>
+    <audio id="clickSFX" src="SOUNDS/Click1.mp3"></audio>
+    <audio id="correctSFX" src="SOUNDS/Correct.mp3"></audio>
+    <audio id="wrongSFX" src="SOUNDS/Wrong.mp3"></audio>
+    <audio id="gameoverSFX" src="SOUNDS/Died.mp3"></audio>
+
+    <div class="frame">
+        <div class="playarea">
+
+            <button id="startbutton">PRESS TO START</button>
+            <div class="statscontainer">
+            <span class="livescontainer">
+                <img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life"><img src="ELEMENTS/UIELEMENTS/heart-card.png" alt="" class="life">
+            </span>
+            <div class="scoring">
+                <h2 class="time">TIME: 30</h2>
+                <h2 class="pointer">POINTS: 0</h2>
+            </div>
+            
+            <img class="setting" src="ELEMENTS/UIELEMENTS/settings.png">
+            </img>
+            </div>
+            <div class="binscontainer">
+                <img src="ELEMENTS/BINS/BIODEGRADABLEBIN.png" alt="" class="bins" data-type="bio">
+                <img src="ELEMENTS/BINS/NON-BIODEGRADABLEBIN.png" alt="" class="bins" data-type="non">
+                <img src="ELEMENTS/BINS/HAZARDOUSBIN.png" alt="" class="bins" data-type="haz">
+            </div>
+        </div>
+    </div>
+
+    <div id="settingsPanel" class="settings-panel">
+      <div class="settings-box">
+        <h2>Game Settings</h2>
+
+        <label>Music Volume</label>
+        <input type="range" id="musicVolume" min="0" max="1" step="0.01" value="0.5">
+
+        <label>SFX Volume</label>
+        <input type="range" id="sfxVolume" min="0" max="1" step="0.01" value="0.8">
+
+        <h3>How to Play</h3>
+        <ul class="guides">
+          <li>Catch trash using the correct bin.</li>
+          <li>Red Bin = Hazardous Waste</li>
+          <li>Blue Bin = Non-biodegradable Waste</li>
+          <li>Green Bin = Biodegradable Waste</li>
+          <li>If trash falls on the ground = lose a life ❤️</li>
+          <li>+2 points and +10 seconds on time for correct sorting</li>
+          <li>-1 point and -5seconds on time for incorrect sorting</li>
+        </ul>
+
+        <button id="closeSettings" class="close-btn">Resume</button>
+        <button id="restartGame" class="restart-btn">Restart</button>
+        <button id="exitGame" class="exit-btn">Quit Game</button>
+      </div>
+    </div>
+
+    <div id="feedbackOverlay"></div>
+    <script src="TRASHDASH.js"></script>
+
+    
+</body>
+</html>
